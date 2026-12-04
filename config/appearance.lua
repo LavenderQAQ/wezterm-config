@@ -11,7 +11,7 @@ return {
 
    -- color scheme
    -- colors = colors,
-   color_scheme = 'carbonfox',
+   color_scheme = 'Dracula',
    colors = { split = '#89B4FA' },
 
    -- background
