@@ -29,6 +29,18 @@ local keys = {
    { key = 'F12', mods = 'NONE',    action = act.ShowDebugOverlay },
    { key = 'f',   mods = mod.SUPER, action = act.Search({ CaseInSensitiveString = '' }) },
    {
+     key = 'p', mods = mod.SUPER,
+     action = act.InputSelector {
+       title = '常用命令', fuzzy = true,
+       choices = {
+         { label = 'kubelet | 最近 100 行日志', id = 'journalctl -u kubelet -n 100 --no-pager' },
+       },
+       action = wezterm.action_callback(function(_, pane, id)
+         if id then pane:send_text(id) end
+       end),
+     },
+   }, 
+   {
       key = 'u',
       mods = mod.SUPER,
       action = wezterm.action.QuickSelectArgs({
