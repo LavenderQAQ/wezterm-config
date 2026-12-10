@@ -6,6 +6,7 @@ return {
    status_update_interval = 1000,
 
    scrollback_lines = 10000,
+   alternate_buffer_wheel_scroll_speed = 0,
 
    hyperlink_rules = {
       -- Matches: a URL in parens: (URL)
