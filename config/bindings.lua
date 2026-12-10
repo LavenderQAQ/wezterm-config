@@ -34,6 +34,7 @@ local keys = {
        title = '常用命令', fuzzy = true,
        choices = {
          { label = 'kubelet | 最近 100 行日志', id = 'journalctl -u kubelet -n 100 --no-pager' },
+         { label = 'tput rmcup | 恢复终端滚动', id = 'tput rmcup' },
        },
        action = wezterm.action_callback(function(_, pane, id)
          if id then pane:send_text(id) end
